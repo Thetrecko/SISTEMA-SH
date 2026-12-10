@@ -7,7 +7,7 @@
 
     <title>INSTITUTO CASA STARK</title>
 
-    <link rel="stylesheet" href="/PARCIAL2CLASE12/estilos.css?v=<?php echo filemtime('estilos.css'); ?>">
+    <link rel="stylesheet" href="estilos.css?v=<?php echo filemtime(__DIR__ . '/estilos.css'); ?>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

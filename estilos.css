@@ -1,0 +1,786 @@
+/* ========================================
+   CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #000000;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ========================================
+   BARRA DE NAVEGACIÓN
+======================================== */
+
+.barra-superior {
+    width: 100%;
+    min-height: 115px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    gap: 25px;
+}
+
+.logo-instituto {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-instituto img {
+    width: 105px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.menu-principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-principal a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu-principal a:hover {
+    color: #666666;
+}
+
+.barra-superior .boton {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    border-radius: 5px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.barra-superior .boton:hover {
+    background: #444444;
+}
+
+/* ========================================
+   FRANJA SECUNDARIA
+======================================== */
+
+.franja-secundaria {
+    width: 100%;
+    height: 9px;
+    background: #333333;
+}
+
+/* ========================================
+   PORTADA
+======================================== */
+
+.portada-instituto {
+    width: 100%;
+    background: #000000;
+    text-align: center;
+}
+
+.portada-contenido {
+    width: 100%;
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.portada-contenido .portada-escudo {
+    width: 420px;
+    height: 420px;
+    max-width: 80vw;
+    object-fit: contain;
+}
+
+.portada-contenido h1 {
+    font-size: 55px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 18px 0 12px;
+}
+
+.portada-subtitulo {
+    color: #cccccc;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* ========================================
+   CARRUSEL
+======================================== */
+
+.carrusel {
+    position: relative;
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto 10px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(255,255,255,0.10);
+}
+
+.carrusel input {
+    display: none;
+}
+
+.carrusel-imagenes {
+    display: flex;
+    width: 400%;
+    transition: transform 0.6s ease;
+}
+
+.carrusel-slide {
+    width: 25%;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.carrusel-slide img {
+    width: 100%;
+    height: 480px;
+    display: block;
+    object-fit: cover;
+}
+
+.texto-slide {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 20px;
+    color: #ffffff;
+    text-align: left;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+}
+
+.texto-slide h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.texto-slide p {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+#slide1:checked ~ .carrusel-imagenes {
+    transform: translateX(0);
+}
+
+#slide2:checked ~ .carrusel-imagenes {
+    transform: translateX(-25%);
+}
+
+#slide3:checked ~ .carrusel-imagenes {
+    transform: translateX(-50%);
+}
+
+#slide4:checked ~ .carrusel-imagenes {
+    transform: translateX(-75%);
+}
+
+.carrusel-controles {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 5;
+}
+
+.carrusel-controles label {
+    width: 13px;
+    height: 13px;
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#slide1:checked ~ .carrusel-controles label[for="slide1"],
+#slide2:checked ~ .carrusel-controles label[for="slide2"],
+#slide3:checked ~ .carrusel-controles label[for="slide3"],
+#slide4:checked ~ .carrusel-controles label[for="slide4"] {
+    background: #000000;
+    border-color: #ffffff;
+}
+
+/* ========================================
+   SECCIONES DE INICIO
+======================================== */
+
+.seccion-inicio {
+    padding: 75px 10%;
+    text-align: center;
+    background: #000000;
+    color: #ffffff;
+}
+
+.seccion-inicio:nth-of-type(even) {
+    background: #151515;
+}
+
+.seccion-inicio h2 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+.seccion-inicio p {
+    max-width: 900px;
+    margin: 0 auto 18px;
+    font-size: 16px;
+    color: #dddddd;
+    line-height: 1.8;
+}
+
+.seccion-actividades {
+    background: #151515 !important;
+}
+
+/* ========================================
+   TARJETAS DE CARRERAS
+======================================== */
+
+.tarjetas-carreras {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.tarjeta-carrera {
+    width: 290px;
+    padding: 30px 25px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 8px;
+    border-top: 5px solid #777777;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.tarjeta-carrera:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(255,255,255,0.15);
+}
+
+.tarjeta-carrera h3 {
+    color: #000000;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-carrera p {
+    color: #333333;
+    font-size: 14px;
+}
+
+/* ========================================
+   BOTONES DE SECCIONES
+======================================== */
+
+.boton-seccion {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.boton-seccion:hover {
+    background: #cccccc;
+}
+
+/* ========================================
+   CONTENEDORES GENERALES
+======================================== */
+
+.contenedor {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(255,255,255,0.08);
+}
+
+.contenedor h1,
+.contenedor h2 {
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ========================================
+   FORMULARIOS
+======================================== */
+
+.formulario {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(255,255,255,0.08);
+}
+
+.formulario label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #222222;
+    font-weight: 600;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.formulario textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+.formulario button,
+.formulario input[type="submit"] {
+    margin-top: 20px;
+    padding: 13px 22px;
+    background: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 700;
+    font-family: inherit;
+}
+
+.formulario button:hover,
+.formulario input[type="submit"]:hover {
+    background: #444444;
+}
+
+/* ========================================
+   TABLAS
+======================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background: #ffffff;
+    color: #000000;
+}
+
+th {
+    background: #000000;
+    color: #ffffff;
+    padding: 14px;
+    text-align: center;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #eeeeee;
+}
+
+tr:hover {
+    background: #dddddd;
+}
+
+/* ========================================
+   BOTONES GENERALES
+======================================== */
+
+.boton,
+button {
+    cursor: pointer;
+}
+
+.boton {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.boton:hover {
+    background: #444444;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+/* ========================================
+   MENSAJES
+======================================== */
+
+.mensaje {
+    padding: 13px;
+    margin: 15px 0;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.mensaje-error {
+    background: #fdeaea;
+    color: #a12626;
+}
+
+.mensaje-exito {
+    background: #eeeeee;
+    color: #222222;
+}
+
+/* ========================================
+   LOGIN - DISEÑO NUEVO
+======================================== */
+
+.login-contenedor {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background: #000000;
+}
+
+.login-caja {
+    width: 100%;
+    max-width: 460px;
+    padding: 35px;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(255,255,255,0.12);
+    text-align: center;
+}
+
+.login-caja > img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.login-caja h1 {
+    color: #000000;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 5px 0 8px;
+}
+
+.login-caja h2 {
+    color: #000000;
+    font-size: 25px;
+    margin: 25px 0 10px;
+}
+
+.login-caja p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.login-descripcion {
+    margin-bottom: 20px;
+}
+
+.login-separador {
+    height: 3px;
+    width: 65px;
+    margin: 15px auto;
+    background: #000000;
+    border-radius: 5px;
+}
+
+.login-caja form {
+    width: 100%;
+    margin: 25px 0 0;
+    text-align: left;
+}
+
+.login-caja label {
+    display: block;
+    margin: 17px 0 8px;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.login-caja input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.login-caja input:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+.login-caja button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.login-caja button:hover {
+    background: #444444;
+}
+
+.login-error {
+    padding: 12px;
+    margin-top: 15px;
+    background: #fdeaea;
+    color: #a12626;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.login-volver {
+    display: inline-block;
+    margin-top: 22px;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.login-volver:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   PIE DE PÁGINA
+======================================== */
+
+footer,
+.pie-pagina {
+    width: 100%;
+    padding: 25px;
+    background: #ffffff;
+    color: #000000;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #000000;
+}
+
+/* ========================================
+   DISEÑO PARA CELULARES
+======================================== */
+
+@media (max-width: 768px) {
+
+    .barra-superior {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu-principal {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu-principal a {
+        font-size: 16px;
+    }
+
+    .portada-contenido {
+        min-height: auto;
+        padding: 45px 18px;
+    }
+
+    .portada-contenido .portada-escudo {
+        width: 260px;
+        height: 260px;
+    }
+
+    .portada-contenido h1 {
+        font-size: 32px;
+    }
+
+    .portada-contenido p {
+        font-size: 16px;
+    }
+
+    .carrusel {
+        width: 100%;
+    }
+
+    .carrusel-slide img {
+        height: 250px;
+    }
+
+    .texto-slide h2 {
+        font-size: 19px;
+    }
+
+    .texto-slide p {
+        font-size: 13px;
+    }
+
+    .seccion-inicio {
+        padding: 45px 5%;
+    }
+
+    .seccion-inicio h2 {
+        font-size: 25px;
+    }
+
+    .contenedor {
+        width: 95%;
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+
+    .login-caja {
+        padding: 25px 20px;
+    }
+
+    .login-caja h1 {
+        font-size: 19px;
+    }
+
+    table {
+        min-width: 600px;
+    }
+/* BOTÓN CERRAR SESIÓN A LA DERECHA */
+
+.barra-superior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.boton-cerrar-sesion {
+    margin-left: auto;
+    margin-right: 0;
+}
+.lista-actividades {
+    list-style: none;
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0;
+    text-align: left;
+}
+
+.lista-actividades li {
+    background: #ffffff;
+    color: #000000;
+    padding: 20px 25px;
+    margin-bottom: 15px;
+    border-left: 5px solid #777777;
+    border-radius: 5px;
+}
+
+.lista-actividades li strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.lista-actividades li p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.lista-actividades,
+.lista-actividades li {
+    list-style: none !important;
+    list-style-type: none !important;
+}
+
+.lista-actividades li::marker {
+    content: "" !important;
+}
+
+.lista-actividades li::before {
+    content: none !important;
+}

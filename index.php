@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -12,7 +13,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="LOGOBLANCO.png">
+
+    <link rel="icon" href="LOGOBLANCO.png">
+
 </head>
 
 <body>
@@ -45,7 +48,7 @@
             <div class="portada-contenido">
 
                 <img
-                    src="/PARCIAL2CLASE12/LOGOBLANCO.png"
+                    src="LOGOBLANCO.png"
                     alt="Escudo del Instituto Casa Stark"
                     class="portada-escudo"
                 >
@@ -66,7 +69,7 @@
                     <div class="carrusel-imagenes">
 
                         <div class="carrusel-slide">
-                            <img src="/PARCIAL2CLASE12/ambientes1.jfif" alt="Ambiente del Instituto Casa Stark">
+                            <img src="ambientes1.jfif" alt="Ambiente del Instituto Casa Stark">
                             <div class="texto-slide">
                                 <h2>Tu futuro comienza acá</h2>
                                 <p>Preparáte para nuevos desafíos y oportunidades.</p>
@@ -74,7 +77,7 @@
                         </div>
 
                         <div class="carrusel-slide">
-                            <img src="/PARCIAL2CLASE12/ambientes2.jfif" alt="Espacio de estudio del instituto">
+                            <img src="ambientes2.jfif" alt="Espacio de estudio del instituto">
                             <div class="texto-slide">
                                 <h2>Aprendé tecnología</h2>
                                 <p>Estudiá carreras orientadas al mundo digital.</p>
@@ -82,7 +85,7 @@
                         </div>
 
                         <div class="carrusel-slide">
-                            <img src="/PARCIAL2CLASE12/ambientes3.jfif" alt="Ambiente educativo del instituto">
+                            <img src="ambientes3.jfif" alt="Ambiente educativo del instituto">
                             <div class="texto-slide">
                                 <h2>Construí tu camino</h2>
                                 <p>Desarrollá tus habilidades y preparate para el futuro.</p>
@@ -90,7 +93,7 @@
                         </div>
 
                         <div class="carrusel-slide">
-                            <img src="/PARCIAL2CLASE12/ambientes4.jfif" alt="Cuarto ambiente del instituto">
+                            <img src="ambientes4.jfif" alt="Cuarto ambiente del instituto">
                             <div class="texto-slide">
                                 <h2>Un espacio para aprender</h2>
                                 <p>Conocé los ambientes del Instituto Casa Stark.</p>
@@ -119,9 +122,9 @@
             <h2>Sobre nuestra institución</h2>
 
             <p>
-                El Instituto Casa Stark fue fundado por Eddar Stark, quien tuvo la visión de crear una institución educativa dedicada al conocimiento, la formación y el desarrollo de las nuevas generaciones.
+                El Instituto Casa Stark fue fundado por Eddard Stark, quien tuvo la visión de crear una institución educativa dedicada al conocimiento, la formación y el desarrollo de las nuevas generaciones.
 
-                Desde sus comienzos, Eddar Stark buscó construir un espacio donde los estudiantes pudieran aprender, descubrir sus capacidades y prepararse para los desafíos del futuro, especialmente en el mundo de la informática y la tecnología.
+                Desde sus comienzos, Eddard Stark buscó construir un espacio donde los estudiantes pudieran aprender, descubrir sus capacidades y prepararse para los desafíos del futuro, especialmente en el mundo de la informática y la tecnología.
 
                 Con el paso del tiempo, la institución fue creciendo y ampliando su propuesta educativa, incorporando nuevas carreras y espacios de formación orientados al desarrollo de software, las redes informáticas y el análisis de sistemas.
 
@@ -250,9 +253,11 @@
     </main>
 
     <footer class="pie-pagina">
+
         <p><strong>INSTITUTO CASA STARK</strong></p>
         <p>Formando profesionales para el futuro.</p>
         <p><?php echo date("Y"); ?> Instituto Casa Stark</p>
+
     </footer>
 
 </body>

@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -14,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="LOGOBLANCO.png">
+    <link rel="icon" href="./LOGOBLANCO.png">
 
 </head>
 
@@ -23,7 +24,7 @@
     <header class="barra-superior">
 
         <a href="index.php" class="logo-instituto">
-            <img src="LOGONEGRO.png" alt="Escudo del Instituto Casa Stark">
+            <img src="./LOGONEGRO.png" alt="Escudo del Instituto Casa Stark">
         </a>
 
         <nav class="menu-principal">
@@ -48,7 +49,7 @@
             <div class="portada-contenido">
 
                 <img
-                    src="LOGOBLANCO.png"
+                    src="./LOGOBLANCO.png"
                     alt="Escudo del Instituto Casa Stark"
                     class="portada-escudo"
                 >
@@ -69,7 +70,7 @@
                     <div class="carrusel-imagenes">
 
                         <div class="carrusel-slide">
-                            <img src="ambientes1.jfif" alt="Ambiente del Instituto Casa Stark">
+                            <img src="./ambientes1.jfif" alt="Ambiente del Instituto Casa Stark">
                             <div class="texto-slide">
                                 <h2>Tu futuro comienza acá</h2>
                                 <p>Preparáte para nuevos desafíos y oportunidades.</p>
@@ -77,7 +78,7 @@
                         </div>
 
                         <div class="carrusel-slide">
-                            <img src="ambientes2.jfif" alt="Espacio de estudio del instituto">
+                            <img src="./ambientes2.jfif" alt="Espacio de estudio del instituto">
                             <div class="texto-slide">
                                 <h2>Aprendé tecnología</h2>
                                 <p>Estudiá carreras orientadas al mundo digital.</p>
@@ -85,7 +86,7 @@
                         </div>
 
                         <div class="carrusel-slide">
-                            <img src="ambientes3.jfif" alt="Ambiente educativo del instituto">
+                            <img src="./ambientes3.jfif" alt="Ambiente educativo del instituto">
                             <div class="texto-slide">
                                 <h2>Construí tu camino</h2>
                                 <p>Desarrollá tus habilidades y preparate para el futuro.</p>
@@ -93,7 +94,7 @@
                         </div>
 
                         <div class="carrusel-slide">
-                            <img src="ambientes4.jfif" alt="Cuarto ambiente del instituto">
+                            <img src="./ambientes4.jfif" alt="Cuarto ambiente del instituto">
                             <div class="texto-slide">
                                 <h2>Un espacio para aprender</h2>
                                 <p>Conocé los ambientes del Instituto Casa Stark.</p>
@@ -262,3 +263,4 @@
 
 </body>
 </html>
+

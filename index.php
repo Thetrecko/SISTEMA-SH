@@ -20,7 +20,7 @@
     <header class="barra-superior">
 
         <a href="index.php" class="logo-instituto">
-            <img src="/PARCIAL2CLASE12/LOGONEGRO.png" alt="Escudo del Instituto Casa Stark">
+            <img src="LOGONEGRO.png" alt="Escudo del Instituto Casa Stark">
         </a>
 
         <nav class="menu-principal">
